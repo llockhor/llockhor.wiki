@@ -1,7 +1,7 @@
 - [🌊 Welkom bij de Wiki van Len Lockhorst](#-welkom-bij-de-wiki-van-len-lockhorst)
   - [🎯 Kern Principes](#-kern-principes)
-  - [🧑‍🤝‍🧑 Ons Team](#-ons-team)
-  - [💾  Onze Applicaties](#-onze-applicaties)
+  - [🧑‍🤝‍🧑 Mijn Team](#-mijn-team)
+  - [💾  Mijn Applicaties](#-mijn-applicaties)
 
 
 ***:rotating_light: ${\color{red} LET\space OP\space !\space Departementaal\space vertrouwelijk }$ :rotating_light:***
@@ -30,12 +30,7 @@ Ik sta voor:
 
 | Naam                  | Rol                              | GitLab Gebruikersnaam  |
 |-----------------------|----------------------------------|------------------------|
-| Ron Offerman          | Technisch Applicatie Beheerder   | @offermanr             |
-| Len Lockhorst         | Technisch Applicatie Beheerder   | @lockhorstl            |
-| Theo Bot              | Technisch Applicatie Beheerder   | @bott                  |
-| Michiel Fritz         | Technisch Applicatie Beheerder   | @fritzm                |
-| Marcel de Bakker      | Technisch Applicatie Beheerder   | @bakkerm12             |
-| Ralph van der Graaf   | Teamleider WM-TAB                | @graafr04              |
+| Len Lockhorst         | Technisch Applicatie Beheerder   | @llockhor            |
 
 
 ## 💾  Mijn Applicaties
@@ -44,9 +39,6 @@ Ik sta voor:
 | --- | -- |
 | [**BOTOVA**](../Applicaties/BOTOVA) | BOTOVA |
 | [**SAWA**](../Applicaties/SAWA) | **PowerBrowser** is een specifiek op het VTH-domein toegesneden zaaksysteem voor |
-| [**REV**](../Applicaties/REV) | REV |
-| [**GIR**](../Applicaties/GIR) | GIR |
-| [**Bodemloket**](../Applicaties/BODEMLOKET) | Bodemloket |
 | [**AMICE**](../Applicaties/AMICE) | AMICE |
 | [**LAVS**](../Applicaties/LAVS) | Landelijk Asbestvolgsysteem |
 | [**Template**](../Applicaties/Template) | Template tbv nieuwe applicatie's/klanten |
