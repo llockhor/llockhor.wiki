@@ -1,28 +1,55 @@
-[[_TOC_]]
+- [🌊 Welkom bij de Wiki van Team Leefomgeving](#-welkom-bij-de-wiki-van-team-leefomgeving)
+  - [🎯 Kern Principes](#-kern-principes)
+  - [🧑‍🤝‍🧑 Ons Team](#-ons-team)
+  - [💾  Onze Applicaties](#-onze-applicaties)
 
-# Algemeen
+
+***:rotating_light: ${\color{red} LET\space OP\space !\space Departementaal\space vertrouwelijk }$ :rotating_light:***
 
 
-# Voorbeeld Querys
 
-## Tellen acties per maand
+# 🌊 Welkom bij de Wiki van Team Leefomgeving
 
-~~~~
-SELECT  Year(ActionStart) as Jaar , Month(ActionStart) as Maand , count(*) As Aantal
-  FROM tblactionlog
-  group by Year(ActionStart) , Month(ActionStart)  
-  order by Year(ActionStart) , Month(ActionStart)
-~~~~
+Wij beheren applicaties uit het domein Leefomgeving.
 
-## Tellen Exceptionlog
 
-Let op dat Personid=0 betekent dat er een niet actieve toets aangeroepen is. In de volgende release zal deze fout duidelijker zijn.
-~~~~
-SELECT count(*) AS Aantal 
-, CAST(DateTimeOccured  AS Date) As Datum
-  FROM tblexception
-  where PersonID <> 0
-  group by CAST(DateTimeOccured  AS Date) 
-  order by CAST(DateTimeOccured  AS Date) DESC
+## 🎯 Kern Principes
 
-~~~~
+Wij staan voor:
+
+- Stabiliteit en continuïteit: Altijd beschikbare en goed presterende applicaties.
+
+- Samenwerking: Nauwe afstemming met functioneel beheer, ontwikkelteams en gebruikers.
+
+- Innovatie en schaalbaarheid: Inspelen op technologische ontwikkelingen om klaar te zijn voor de toekomst.
+
+- Veiligheid en compliance: Bescherming van data en naleving van wet- en regelgeving.
+
+
+## 🧑‍🤝‍🧑 Ons Team
+
+| Naam                  | Rol                              | GitLab Gebruikersnaam  |
+|-----------------------|----------------------------------|------------------------|
+| Ron Offerman          | Technisch Applicatie Beheerder   | @offermanr             |
+| Len Lockhorst         | Technisch Applicatie Beheerder   | @lockhorstl            |
+| Theo Bot              | Technisch Applicatie Beheerder   | @bott                  |
+| Michiel Fritz         | Technisch Applicatie Beheerder   | @fritzm                |
+| Marcel de Bakker      | Technisch Applicatie Beheerder   | @bakkerm12             |
+| Ralph van der Graaf   | Teamleider WM-TAB                | @graafr04              |
+
+
+## 💾  Onze Applicaties
+
+| Applicatie | Beschrijving | 
+| --- | -- |
+| [**BOTOVA**](../Applicaties/BOTOVA) | BOTOVA |
+| [**SAWA**](../Applicaties/SAWA) | **PowerBrowser** is een specifiek op het VTH-domein toegesneden zaaksysteem voor |
+| [**REV**](../Applicaties/REV) | REV |
+| [**GIR**](../Applicaties/GIR) | GIR |
+| [**Bodemloket**](../Applicaties/BODEMLOKET) | Bodemloket |
+| [**AMICE**](../Applicaties/AMICE) | AMICE |
+| [**LAVS**](../Applicaties/LAVS) | Landelijk Asbestvolgsysteem |
+| [**Template**](../Applicaties/Template) | Template tbv nieuwe applicatie's/klanten |
+
+
+📌 *Hulp nodig? Neem contact op met een van de engineers via de de mail of Microsoft Teams*
