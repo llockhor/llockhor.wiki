@@ -4,10 +4,6 @@
   - [💾  Mijn Applicaties](#-mijn-applicaties)
 
 
-***:rotating_light: ${\color{red} LET\space OP\space !\space Departementaal\space vertrouwelijk }$ :rotating_light:***
-
-
-
 # 🌊 Welkom bij de Wiki van Len Lockhorst
 
 Ik beheer allerlei applicaties.
