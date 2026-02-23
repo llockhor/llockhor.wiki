@@ -8,14 +8,14 @@
 
 
 
-# 🌊 Welkom bij de Wiki van Team Leefomgeving
+# 🌊 Welkom bij de Wiki van Len Lockhorst
 
-Wij beheren applicaties uit het domein Leefomgeving.
+Ik beheer allerlei applicaties.
 
 
 ## 🎯 Kern Principes
 
-Wij staan voor:
+Ik sta voor:
 
 - Stabiliteit en continuïteit: Altijd beschikbare en goed presterende applicaties.
 
@@ -38,7 +38,7 @@ Wij staan voor:
 | Ralph van der Graaf   | Teamleider WM-TAB                | @graafr04              |
 
 
-## 💾  Onze Applicaties
+## 💾  Mijn Applicaties
 
 | Applicatie | Beschrijving | 
 | --- | -- |
