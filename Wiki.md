@@ -1,4 +1,4 @@
-- [🌊 Welkom bij de Wiki van Team Leefomgeving](#-welkom-bij-de-wiki-van-team-leefomgeving)
+- [🌊 Welkom bij de Wiki van Len Lockhorst](#-welkom-bij-de-wiki-van-len-lockhorst)
   - [🎯 Kern Principes](#-kern-principes)
   - [🧑‍🤝‍🧑 Ons Team](#-ons-team)
   - [💾  Onze Applicaties](#-onze-applicaties)
