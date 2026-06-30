@@ -6,7 +6,7 @@
 
 # 🌊 Welkom bij de Wiki van Len Lockhorst
 
-Ik beheer, als Technisch Applicatiebeheerder allerlei Overheids-applicaties.
+Ik beheer, als Technisch Applicatiebeheerder, allerlei Overheids-applicaties.
 
 
 ## 🎯 Kern Principes
