@@ -6,7 +6,7 @@
 
 # 🌊 Welkom bij de Wiki van Len Lockhorst
 
-Ik beheer allerlei applicaties.
+Ik beheer, als Technisch Applicatiebeheerder allerlei Overheids-applicaties.
 
 
 ## 🎯 Kern Principes
@@ -34,7 +34,7 @@ Ik sta voor:
 | Applicatie | Beschrijving | 
 | --- | -- |
 | [**BOTOVA**](../Applicaties/BOTOVA) | BOTOVA |
-| [**SAWA**](../Applicaties/SAWA) | **PowerBrowser** is een specifiek op het VTH-domein toegesneden zaaksysteem voor |
+| [**SAWA**](../Applicaties/SAWA) | **PowerBrowser** is een specifiek op het VTH-domein toegesneden zaaksysteem |
 | [**AMICE**](../Applicaties/AMICE) | AMICE |
 | [**LAVS**](../Applicaties/LAVS) | Landelijk Asbestvolgsysteem |
 | [**Template**](../Applicaties/Template) | Template tbv nieuwe applicatie's/klanten |
